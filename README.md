@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Hi%2C%20I'm%20Lydiah&fontSize=50&animation=fadeIn&fontAlignY=35" width="100%" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=2F81F7gradient&height=200&section=header&text=Hi%2C%20I'm%20Lydiah&fontSize=50&animation=fadeIn&fontAlignY=35" width="100%" alt="header" />
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Graduate+Property+Valuer;Backend+Developer;PropTech+Enthusiast" alt="Typing SVG" />
