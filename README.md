@@ -2,8 +2,9 @@
 *Graduate Property Valuer | Backend Developer | PropTech Enthusiast*
 * I work at the intersection of **Real Estate, Technology and Data**.
   
-## 🔭 What I'm working on - 🏠 
-**DPVMS (Digital Property Valuation Management System)**: a Django backend for managing property valuations digitally 
+## 🔭 What I'm working on - 🏠
+
+-**DPVMS (Digital Property Valuation Management System)**: a Django backend for managing property valuations digitally 
 - 📚 Deepening my skills in PropTech, APIs and data handling
 
 ## 🛠️ Tech stack 
