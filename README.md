@@ -23,13 +23,6 @@ I work at the intersection of **Real Estate, Technology and Data**. I hold a deg
 ## 🏡 Beyond code
 
 - Property valuation and market analysis
-
-
-
-- Tracing property history and ownership using title numbers, maps and mutations
-
-
-
 - Land and real estate due diligence
 
 ## 📊 GitHub stats
