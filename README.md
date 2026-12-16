@@ -29,7 +29,7 @@ I work at the intersection of **Real Estate, Technology and Data**. I hold a deg
 
 ![Lydiah's GitHub stats](https://github-readme-stats.vercel.app/api?username=Lydiah-Nyawira&show_icons=true&theme=default)
 
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Lydiah_Nyawira&layout=compact)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Lydiah-Nyawira&layout=compact)
 
 ## 📫 Let's connect
 
